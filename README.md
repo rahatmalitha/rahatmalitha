@@ -12,7 +12,7 @@
   <!-- =============================================================================== -->
   
   <a href="https://github.com/rahatmalitha">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=171717&height=280&section=header&text=Md.%20Rahat%20Malitha&fontSize=60&fontColor=C026D3&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20CSE%20Student&descSize=20&descAlignY=62&descAlign=50" width="100%" alt="Header Banner" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=171717&height=280&section=header&text=Md.%20Rahat%20Malitha&fontSize=60&fontColor=C026D3&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%7C%20Competitive%20Programmer%20%7C%20CSE%20Student&descSize=20&descAlignY=62&descAlign=50" width="100%" alt="Header Banner" />
   </a>
 
   <br />
