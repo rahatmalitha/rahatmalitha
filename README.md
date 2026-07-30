@@ -277,7 +277,7 @@
 
   <!-- Contribution Activity Graph -->
   <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=mdrahatmalitha&theme=react-dark&bg_color=171717&color=C026D3&line=8A2BE2&point=ffffff&area=true&hide_border=false" width="95%" alt="Contribution Graph" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_ACTUAL_USERNAME&theme=react-dark&bg_color=171717&color=C026D3&line=8A2BE2&point=ffffff&area=true&hide_border=false" width="95%" alt="Contribution Graph" />
   </p>
 
   <br />
