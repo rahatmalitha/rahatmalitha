@@ -11,7 +11,7 @@
   <!-- HERO BANNER SECTION                                                             -->
   <!-- =============================================================================== -->
   
-  <a href="https://github.com/mdrahatmalitha">
+  <a href="https://github.com/rahatmalitha">
     <img src="https://capsule-render.vercel.app/api?type=waving&color=171717&height=280&section=header&text=Md.%20Rahat%20Malitha&fontSize=60&fontColor=C026D3&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20CSE%20Student&descSize=20&descAlignY=62&descAlign=50" width="100%" alt="Header Banner" />
   </a>
 
@@ -34,19 +34,19 @@
   <!-- =============================================================================== -->
 
   <p align="center">
-    <a href="https://github.com/mdrahatmalitha" target="_blank">
+    <a href="https://github.com/rahatmalitha" target="_blank">
       <img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=8A2BE2" alt="GitHub" />
     </a>
-    <a href="https://linkedin.com/in/mdrahatmalitha" target="_blank">
+    <a href="https://linkedin.com/in/rahatmalitha" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="https://mdrahatmalitha.dev" target="_blank">
+    <a href="https://rahatmalitha.dev" target="_blank">
       <img src="https://img.shields.io/badge/Portfolio-C026D3?style=for-the-badge&logo=react&logoColor=white" alt="Portfolio" />
     </a>
     <a href="mailto:rahat.malitha@example.com" target="_blank">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <a href="https://twitter.com/mdrahatmalitha" target="_blank">
+    <a href="https://twitter.com/rahatmalitha" target="_blank">
       <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
     </a>
     <a href="https://discord.com" target="_blank">
@@ -160,17 +160,11 @@
     <td width="50%" valign="top">
       <h3 align="center">🏫 CityAid</h3>
       <p align="center"><i>Comprehensive Classroom Management System</i></p>
-      <p>
-        A powerful platform designed to streamline classroom administration, resource sharing, student tracking, and automated announcements in educational environments.
-      </p>
+      <p>A powerful platform designed to streamline classroom administration, resource sharing, student tracking, and automated announcements in educational environments.</p>
       <p><b>Built with:</b> React, Node.js, Express, MongoDB, Tailwind CSS</p>
       <p align="center">
-        <a href="https://github.com/mdrahatmalitha/CityAid" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub_Repo-171717?style=flat-square&logo=github&logoColor=C026D3" alt="GitHub Code" />
-        </a>
-        <a href="https://cityaid-demo.com" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-8A2BE2?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
-        </a>
+        <a href="https://github.com/rahatmalitha/CityAid" target="_blank"><img src="https://img.shields.io/badge/GitHub_Repo-171717?style=flat-square&logo=github&logoColor=C026D3" alt="GitHub Code" /></a>
+        <a href="https://cityaid-demo.com" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-8A2BE2?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
       </p>
     </td>
 
@@ -178,17 +172,11 @@
     <td width="50%" valign="top">
       <h3 align="center">🌐 CityLink</h3>
       <p align="center"><i>Student & Alumni Network Platform</i></p>
-      <p>
-        An interactive communication platform connecting university students with alumni for mentorship, career guidance, events, and community building.
-      </p>
+      <p>An interactive communication platform connecting university students with alumni for mentorship, career guidance, events, and community building.</p>
       <p><b>Built with:</b> Next.js, PostgreSQL, TypeScript, Tailwind CSS</p>
       <p align="center">
-        <a href="https://github.com/mdrahatmalitha/CityLink" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub_Repo-171717?style=flat-square&logo=github&logoColor=C026D3" alt="GitHub Code" />
-        </a>
-        <a href="https://citylink-demo.com" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-8A2BE2?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
-        </a>
+        <a href="https://github.com/rahatmalitha/CityLink" target="_blank"><img src="https://img.shields.io/badge/GitHub_Repo-171717?style=flat-square&logo=github&logoColor=C026D3" alt="GitHub Code" /></a>
+        <a href="https://citylink-demo.com" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-8A2BE2?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
       </p>
     </td>
   </tr>
@@ -197,17 +185,11 @@
     <td width="50%" valign="top">
       <h3 align="center">💼 Portfolio Website</h3>
       <p align="center"><i>Personal Developer Portfolio</i></p>
-      <p>
-        A ultra-modern responsive portfolio showcasing my experience, project cases, technical skill sets, and interactive contact forms.
-      </p>
+      <p>An ultra-modern responsive portfolio showcasing my experience, project cases, technical skill sets, and interactive contact forms.</p>
       <p><b>Built with:</b> React, Tailwind CSS, Framer Motion</p>
       <p align="center">
-        <a href="https://github.com/mdrahatmalitha/portfolio" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub_Repo-171717?style=flat-square&logo=github&logoColor=C026D3" alt="GitHub Code" />
-        </a>
-        <a href="https://mdrahatmalitha.dev" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-8A2BE2?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
-        </a>
+        <a href="https://github.com/rahatmalitha/portfolio" target="_blank"><img src="https://img.shields.io/badge/GitHub_Repo-171717?style=flat-square&logo=github&logoColor=C026D3" alt="GitHub Code" /></a>
+        <a href="https://rahatmalitha.dev" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-8A2BE2?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
       </p>
     </td>
 
@@ -215,17 +197,11 @@
     <td width="50%" valign="top">
       <h3 align="center">🤖 AI Innovation Suite</h3>
       <p align="center"><i>Smart Automation & Machine Learning Modules</i></p>
-      <p>
-        A collection of experimental Python AI tools, integrating machine learning algorithms and natural language capabilities for real-world tasks.
-      </p>
+      <p>A collection of experimental Python AI tools, integrating machine learning algorithms and natural language capabilities for real-world tasks.</p>
       <p><b>Built with:</b> Python, TensorFlow, OpenCV, FastAPI</p>
       <p align="center">
-        <a href="https://github.com/mdrahatmalitha/AI-Projects" target="_blank">
-          <img src="https://img.shields.io/badge/GitHub_Repo-171717?style=flat-square&logo=github&logoColor=C026D3" alt="GitHub Code" />
-        </a>
-        <a href="https://github.com/mdrahatmalitha/AI-Projects" target="_blank">
-          <img src="https://img.shields.io/badge/Live_Demo-8A2BE2?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
-        </a>
+        <a href="https://github.com/rahatmalitha/AI-Projects" target="_blank"><img src="https://img.shields.io/badge/GitHub_Repo-171717?style=flat-square&logo=github&logoColor=C026D3" alt="GitHub Code" /></a>
+        <a href="https://github.com/rahatmalitha/AI-Projects" target="_blank"><img src="https://img.shields.io/badge/Live_Demo-8A2BE2?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" /></a>
       </p>
     </td>
   </tr>
@@ -245,7 +221,7 @@
 <div align="center">
   <h2>🏆 GitHub Achievements</h2>
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=mdrahatmalitha&theme=darkhub&column=6&margin-w=15&margin-h=15&no-bg=true" alt="GitHub Trophies" />
+    <img src="https://github-profile-trophy.vercel.app/?username=rahatmalitha&theme=darkhub&column=6&margin-w=15&margin-h=15&no-bg=true" alt="GitHub Trophies" />
   </a>
 </div>
 
@@ -261,34 +237,30 @@
 
   <!-- GitHub Stats & Top Languages -->
   <p align="center">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=mdrahatmalitha&show_icons=true&theme=synthwave&title_color=C026D3&icon_color=8A2BE2&text_color=ffffff&bg_color=171717&border_color=8A2BE2&hide_border=false" alt="GitHub Stats" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rahatmalitha&show_icons=true&theme=dark&title_color=c026d3&icon_color=8a2be2&text_color=ffffff&bg_color=171717&border_color=8a2be2" alt="GitHub Stats" />
     &nbsp;&nbsp;&nbsp;
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdrahatmalitha&layout=compact&theme=synthwave&title_color=C026D3&icon_color=8A2BE2&text_color=ffffff&bg_color=171717&border_color=8A2BE2&hide_border=false" alt="Top Languages" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahatmalitha&layout=compact&theme=dark&title_color=c026d3&icon_color=8a2be2&text_color=ffffff&bg_color=171717&border_color=8a2be2" alt="Top Languages" />
   </p>
 
   <br />
 
-  <!-- GitHub Streak & Activity -->
+  <!-- GitHub Streak -->
   <p align="center">
-    <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=mdrahatmalitha&theme=dark&background=171717&border=8A2BE2&stroke=C026D3&ring=C026D3&fire=8A2BE2&currStreakNum=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" alt="GitHub Streak" />
+    <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=rahatmalitha&theme=dark&background=171717&border=8A2BE2&stroke=C026D3&fire=8A2BE2&currStreakNum=ffffff&sideNums=ffffff&sideLabels=ffffff&dates=ffffff" alt="GitHub Streak" />
   </p>
 
   <br />
 
   <!-- Contribution Activity Graph -->
   <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_ACTUAL_USERNAME&theme=react-dark&bg_color=171717&color=C026D3&line=8A2BE2&point=ffffff&area=true&hide_border=false" width="95%" alt="Contribution Graph" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=rahatmalitha&theme=react-dark&bg_color=171717&color=C026D3&line=8A2BE2&point=ffffff" width="95%" alt="Contribution Graph" />
   </p>
 
   <br />
 
   <!-- Contribution Snake Animation -->
   <h3>🐍 Contribution Snake</h3>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdrahatmalitha/mdrahatmalitha/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mdrahatmalitha/mdrahatmalitha/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/mdrahatmalitha/mdrahatmalitha/output/github-contribution-grid-snake.svg" width="95%">
-  </picture>
+  <img src="https://raw.githubusercontent.com/rahatmalitha/rahatmalitha/output/github-contribution-grid-snake.svg" alt="Contribution Snake" width="95%" />
 
 </div>
 
@@ -310,7 +282,7 @@
 
   <!-- Random Dev Quote -->
   <a href="https://github.com/quotes-readme">
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=synthwave" alt="Developer Quote" />
+    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Developer Quote" />
   </a>
 
   <br /><br />
@@ -320,12 +292,12 @@
     <tr>
       <td align="center">
         <b>👀 Profile Visitors</b><br /><br />
-        <img src="https://komarev.com/ghpvc/?username=mdrahatmalitha&color=8A2BE2&style=for-the-badge&label=PROFILE+VIEWS" alt="Visitor Counter" />
+        <img src="https://komarev.com/ghpvc/?username=rahatmalitha&color=8A2BE2&style=for-the-badge&label=PROFILE+VIEWS" alt="Visitor Counter" />
       </td>
       <td width="30"></td>
       <td align="center">
         <b>☕ Fuel Level</b><br /><br />
-        <a href="https://www.buymeacoffee.com/mdrahatmalitha" target="_blank">
+        <a href="https://www.buymeacoffee.com/rahatmalitha" target="_blank">
           <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
         </a>
       </td>
@@ -348,7 +320,7 @@
 
   <br />
 
-  <a href="https://github.com/mdrahatmalitha">
+  <a href="https://github.com/rahatmalitha">
     <img src="https://capsule-render.vercel.app/api?type=waving&color=171717&height=120&section=footer&text=Thanks%20for%20Visiting!%20🚀&fontSize=30&fontColor=C026D3&animation=twinkling" width="100%" alt="Footer Banner" />
   </a>
 
