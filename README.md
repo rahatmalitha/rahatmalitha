@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="![Uploading image.png…]()
-" />
+<img src="./assets/ascii-art.png" />
 
 <h1>RAHAT MALITHA</h1>
 
